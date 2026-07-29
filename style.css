@@ -4,16 +4,32 @@
     box-sizing: border-box;
     text-decoration: none;
 }
-a{
+
+h1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 80px;
+    color: blue;
+}
+
+a {
     color: black;
     padding: 20px;
-    border: 1px solid brown;
+    border: 2px solid brown;
+    border-radius: 20px;
+    text-align: center;
 }
-a:hover{
+
+a:hover {
     color: white;
     background-color: brown;
 }
-h1{
+
+.sjsnsj {
+    display: flex;
+    align-items: center;
+    justify-content: center;
     height: 100vh;
-    font-size: 80px;
+    flex-direction: column;
 }
