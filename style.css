@@ -1,0 +1,19 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+a{
+    color: black;
+    padding: 20px;
+    border: 1px solid brown;
+}
+a:hover{
+    color: white;
+    background-color: brown;
+}
+h1{
+    height: 100vh;
+    font-size: 80px;
+}
